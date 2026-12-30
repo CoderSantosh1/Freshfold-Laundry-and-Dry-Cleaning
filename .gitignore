@@ -1,0 +1,10 @@
+# Only the theme upload files are tracked
+/*
+!/.gitignore
+!/assets/
+!/components/
+!/lib/
+!/content.json
+!/theme.json
+!/EXPORT-NOTES.txt
+*.zip

@@ -1,0 +1,39 @@
+{
+  "key": "FreshfoldFAQ1",
+  "sectionType": "FAQ",
+  "folder": "faq",
+  "name": "FreshfoldFAQ1",
+  "editorFields": [
+    "tagline",
+    "heading",
+    "headingAccent",
+    "laundryFaqs"
+  ],
+  "defaultContent": {
+    "tagline": "FAQS",
+    "heading": "Frequently Asked",
+    "headingAccent": "Questions",
+    "laundryFaqs": [
+      {
+        "query": "What services do you offer?",
+        "reply": "We offer wash and fold, dry cleaning, steam ironing, household linen cleaning and doorstep pickup and delivery."
+      },
+      {
+        "query": "Is it safe for delicate fabrics?",
+        "reply": "Yes. Every garment is sorted by fabric and colour, and delicates get a gentle cycle or dry cleaning as the care label requires."
+      },
+      {
+        "query": "Do you provide pickup and delivery?",
+        "reply": "Yes. Book a slot and our team collects your laundry from your door and brings it back fresh and folded."
+      },
+      {
+        "query": "How much does the service cost?",
+        "reply": "Pricing depends on the service, garment type and weight. We share a clear quote before any work begins."
+      },
+      {
+        "query": "Do you serve businesses too?",
+        "reply": "We serve households as well as salons, hotels, restaurants and offices with regular pickup schedules."
+      }
+    ]
+  }
+}

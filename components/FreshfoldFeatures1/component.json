@@ -1,0 +1,38 @@
+{
+  "key": "FreshfoldFeatures1",
+  "sectionType": "Features",
+  "folder": "features",
+  "name": "FreshfoldFeatures1",
+  "editorFields": [
+    "icon",
+    "heading",
+    "careHighlights"
+  ],
+  "defaultContent": {
+    "icon": "WashingMachine",
+    "heading": "Trusted Fabric Care",
+    "careHighlights": [
+      {
+        "icon": "Headset",
+        "badgeText": "24/7",
+        "highlightTitle": "Pickup",
+        "highlightText": "Easy Booking"
+      },
+      {
+        "icon": "Calendar",
+        "highlightTitle": "Fast",
+        "highlightText": "48-Hour Delivery"
+      },
+      {
+        "icon": "Shield",
+        "highlightTitle": "Fabric",
+        "highlightText": "Care Guaranteed"
+      },
+      {
+        "icon": "Settings",
+        "highlightTitle": "Complete",
+        "highlightText": "Laundry Solutions"
+      }
+    ]
+  }
+}

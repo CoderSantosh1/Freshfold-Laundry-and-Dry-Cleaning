@@ -1,0 +1,44 @@
+{
+  "key": "FreshfoldAbout1",
+  "sectionType": "About",
+  "folder": "about",
+  "name": "FreshfoldAbout1",
+  "editorFields": [
+    "tagline",
+    "heading",
+    "headingAccent",
+    "intro",
+    "laundryImage",
+    "laundryImageAlt",
+    "foldedImage",
+    "foldedImageAlt",
+    "milestones"
+  ],
+  "defaultContent": {
+    "tagline": "ABOUT US",
+    "heading": "Your Trusted Partner in",
+    "headingAccent": "Laundry & Dry Cleaning",
+    "intro": "FreshFold provides careful washing, dry cleaning and steam ironing for homes, offices and hotels. Our trained team sorts, cleans and finishes every garment so it returns fresh, soft and ready to wear.",
+    "laundryImage": "assets/img/about-main.webp",
+    "laundryImageAlt": "Modern laundromat with front-load washing machines",
+    "foldedImage": "assets/img/about-folded.webp",
+    "foldedImageAlt": "Neatly folded stack of clean clothes",
+    "milestones": [
+      {
+        "icon": "Award",
+        "figure": "10+",
+        "caption": "Years Experience"
+      },
+      {
+        "icon": "Users",
+        "figure": "5000+",
+        "caption": "Orders Delivered"
+      },
+      {
+        "icon": "Handshake",
+        "figure": "800+",
+        "caption": "Happy Clients"
+      }
+    ]
+  }
+}

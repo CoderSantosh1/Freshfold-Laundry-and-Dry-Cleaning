@@ -1,0 +1,32 @@
+{
+  "key": "FreshfoldContact1",
+  "sectionType": "Contact",
+  "folder": "contact",
+  "name": "FreshfoldContact1",
+  "editorFields": [
+    "tagline",
+    "heading",
+    "headingAccent",
+    "intro",
+    "firstNameText",
+    "lastNameText",
+    "emailText",
+    "phoneText",
+    "subjectText",
+    "messageText",
+    "submitText"
+  ],
+  "defaultContent": {
+    "tagline": "CONTACT US",
+    "heading": "Get in",
+    "headingAccent": "Touch",
+    "intro": "Have a question, need a quote, or want to schedule a laundry pickup? Fill out the form below and our team will get back to you shortly.",
+    "firstNameText": "First Name *",
+    "lastNameText": "Last Name *",
+    "emailText": "Email *",
+    "phoneText": "Phone Number *",
+    "subjectText": "Subject *",
+    "messageText": "Message *",
+    "submitText": "Send Message"
+  }
+}

@@ -1,0 +1,8 @@
+Lestow Theme Upload package
+Theme key: freshfold-laundry-20261230
+Title: FreshFold Laundry
+Category: laundry
+
+Next steps:
+1) Ensure theme.json key is unique
+2) ZIP this folder and upload at /admin/theme-upload

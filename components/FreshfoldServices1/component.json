@@ -1,0 +1,43 @@
+{
+  "key": "FreshfoldServices1",
+  "sectionType": "Services",
+  "folder": "services",
+  "name": "FreshfoldServices1",
+  "editorFields": [
+    "tagline",
+    "heading",
+    "headingAccent",
+    "subheading",
+    "serviceHref",
+    "laundryServices"
+  ],
+  "defaultContent": {
+    "tagline": "OUR SERVICES",
+    "heading": "Complete",
+    "headingAccent": "Laundry Care",
+    "subheading": "From everyday washing to delicate dry cleaning, we offer complete fabric care for homes and businesses.",
+    "serviceHref": "#contact",
+    "laundryServices": [
+      {
+        "serviceName": "Wash & Fold",
+        "serviceImage": "assets/img/service-wash-fold.webp",
+        "serviceAlt": "Folded clean clothes"
+      },
+      {
+        "serviceName": "Dry Cleaning",
+        "serviceImage": "assets/img/service-dry-cleaning.webp",
+        "serviceAlt": "Pressed white shirts on a rail"
+      },
+      {
+        "serviceName": "Steam Ironing",
+        "serviceImage": "assets/img/service-ironing.webp",
+        "serviceAlt": "Steam iron on fabric"
+      },
+      {
+        "serviceName": "Household Linen",
+        "serviceImage": "assets/img/service-linen.webp",
+        "serviceAlt": "Freshly washed fabrics drying"
+      }
+    ]
+  }
+}

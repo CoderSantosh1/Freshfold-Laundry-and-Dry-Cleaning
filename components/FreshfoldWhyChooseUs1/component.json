@@ -1,0 +1,45 @@
+{
+  "key": "FreshfoldWhyChooseUs1",
+  "sectionType": "WhyChooseUs",
+  "folder": "whychooseus",
+  "name": "FreshfoldWhyChooseUs1",
+  "editorFields": [
+    "tagline",
+    "heading",
+    "headingAccent",
+    "intro",
+    "careImage",
+    "careImageAlt",
+    "carePoints"
+  ],
+  "defaultContent": {
+    "tagline": "WHY CHOOSE US",
+    "heading": "We Deliver Spotless",
+    "headingAccent": "Laundry Results",
+    "intro": "With fabric expertise, quick turnaround and a commitment to hygiene, we make sure your clothes stay fresh, safe and well looked after.",
+    "careImage": "assets/img/why-choose.webp",
+    "careImageAlt": "Commercial washing machines in a laundry",
+    "carePoints": [
+      {
+        "icon": "Award",
+        "pointTitle": "Skilled Team",
+        "pointText": "Trained fabric care specialists."
+      },
+      {
+        "icon": "Clock",
+        "pointTitle": "Quick Turnaround",
+        "pointText": "On-time pickup and delivery."
+      },
+      {
+        "icon": "Shield",
+        "pointTitle": "Gentle Care",
+        "pointText": "Safe detergents and fabric-wise washing."
+      },
+      {
+        "icon": "Sparkles",
+        "pointTitle": "Complete Solutions",
+        "pointText": "Wash, dry clean and ironing under one roof."
+      }
+    ]
+  }
+}

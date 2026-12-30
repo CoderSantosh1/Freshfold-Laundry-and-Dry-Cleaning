@@ -1,0 +1,51 @@
+{
+  "key": "FreshfoldFooter1",
+  "sectionType": "Footer",
+  "folder": "footer",
+  "name": "FreshfoldFooter1",
+  "editorFields": [
+    "logoImage",
+    "logoAlt",
+    "phone",
+    "email",
+    "address",
+    "socialLinks"
+  ],
+  "defaultContent": {
+    "logo": "assets/logo/white-logo.webp",
+    "logoImage": "assets/logo/white-logo.webp",
+    "logoAlt": "FreshFold",
+    "email": "info@xyz.com",
+    "emailHref": "mailto:info@xyz.com",
+    "phone": "+100000000000",
+    "phoneHref": "tel:+100000000000",
+    "address": "42 Clean Street, New York, NY 10001",
+    "copyright": "Copyright © 2026. All rights reserved.",
+    "socialLinks": [
+      {
+        "icon": "facebook",
+        "label": "facebook",
+        "url": "https://facebook.com",
+        "href": "https://facebook.com"
+      },
+      {
+        "icon": "instagram",
+        "label": "instagram",
+        "url": "https://instagram.com",
+        "href": "https://instagram.com"
+      },
+      {
+        "icon": "youtube",
+        "label": "youtube",
+        "url": "https://youtube.com",
+        "href": "https://youtube.com"
+      },
+      {
+        "icon": "linkedin",
+        "label": "linkedin",
+        "url": "https://linkedin.com",
+        "href": "https://linkedin.com"
+      }
+    ]
+  }
+}

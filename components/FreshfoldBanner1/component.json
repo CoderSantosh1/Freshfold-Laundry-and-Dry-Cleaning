@@ -1,0 +1,31 @@
+{
+  "key": "FreshfoldBanner1",
+  "sectionType": "Banner",
+  "folder": "banner",
+  "name": "FreshfoldBanner1",
+  "editorFields": [
+    "tagline",
+    "heading",
+    "headingAccent",
+    "intro",
+    "pickupButton",
+    "pickupHref",
+    "servicesButton",
+    "servicesHref",
+    "washImage",
+    "washImageAlt"
+  ],
+  "defaultContent": {
+    "id": "home",
+    "tagline": "LAUNDRY & DRY CLEANING",
+    "heading": "Fresh, Clean",
+    "headingAccent": "Laundry Service",
+    "intro": "Expert washing, dry cleaning and ironing with doorstep pickup and delivery, so your clothes come back fresh and neatly folded.",
+    "pickupButton": "Schedule Pickup",
+    "pickupHref": "#contact",
+    "servicesButton": "Our Services",
+    "servicesHref": "#services",
+    "washImage": "assets/img/banner.webp",
+    "washImageAlt": "Row of washing machines in a bright laundry"
+  }
+}

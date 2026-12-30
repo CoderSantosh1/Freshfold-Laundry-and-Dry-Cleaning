@@ -1,0 +1,76 @@
+{
+  "key": "freshfold-laundry-20261230",
+  "title": "FreshFold Laundry",
+  "type": "Single Page Website",
+  "categorySlug": "laundry",
+  "previewImage": "assets/preview.webp",
+  "image": "assets/preview.webp",
+  "previewDescription": "FreshFold laundry and dry cleaning",
+  "pages": [
+    {
+      "id": "home",
+      "label": "Home",
+      "sections": [
+        "Header",
+        "Banner",
+        "Features",
+        "About",
+        "Services",
+        "WhyChooseUs",
+        "FAQ",
+        "Contact",
+        "Footer"
+      ],
+      "sectionType": "Home"
+    }
+  ],
+  "homeSectionOrder": [
+    "Header",
+    "Banner",
+    "Features",
+    "About",
+    "Services",
+    "WhyChooseUs",
+    "FAQ",
+    "Contact",
+    "Footer"
+  ],
+  "sectionVariants": {
+    "FAQ": "FreshfoldFAQ1",
+    "About": "FreshfoldAbout1",
+    "Banner": "FreshfoldBanner1",
+    "Footer": "FreshfoldFooter1",
+    "Header": "FreshfoldHeader1",
+    "Contact": "FreshfoldContact1",
+    "Features": "FreshfoldFeatures1",
+    "Services": "FreshfoldServices1",
+    "WhyChooseUs": "FreshfoldWhyChooseUs1"
+  },
+  "variables": {
+    "--blue-bg": "#0a4754",
+    "--hero-bg": "#062a33",
+    "--font-body": "\"DM Sans\", sans-serif",
+    "--font-sans": "var(--font-body)",
+    "--header-bg": "#ffffff",
+    "--color-text": "var(--secondary-text)",
+    "--font-serif": "var(--font-heading)",
+    "--hero-title": "#ffffff",
+    "--primary-bg": "#0fa3b1",
+    "--color-brand": "var(--primary-bg)",
+    "--font-button": "\"DM Sans\", sans-serif",
+    "--header-text": "#0c3440",
+    "--font-heading": "\"Outfit\", sans-serif",
+    "--primary-text": "#ffffff",
+    "--secondary-bg": "#ffffff",
+    "--color-bg-main": "var(--secondary-bg)",
+    "--color-heading": "var(--secondary-text)",
+    "--color-primary": "var(--primary-bg)",
+    "--secondary-text": "#0c3440",
+    "--primary-link-bg": "#0fa3b1",
+    "--color-text-light": "#2b5c6b",
+    "--secondary-link-bg": "#0a4754",
+    "--primary-link-color": "#ffffff"
+  },
+  "order": 390,
+  "status": "Active"
+}

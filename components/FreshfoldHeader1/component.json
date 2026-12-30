@@ -1,0 +1,68 @@
+{
+  "key": "FreshfoldHeader1",
+  "sectionType": "Header",
+  "folder": "header",
+  "name": "FreshfoldHeader1",
+  "editorFields": [
+    "logoImage",
+    "logoAlt",
+    "logoText",
+    "contactStrip"
+  ],
+  "defaultContent": {
+    "logo": "assets/logo/logo.webp",
+    "logoImage": "assets/logo/logo.webp",
+    "logoAlt": "FreshFold",
+    "logoText": "FreshFold",
+    "logoTagline": "Laundry & Dry Cleaning",
+    "menu": [
+      {
+        "label": "Home",
+        "name": "Home",
+        "href": "#home",
+        "url": "#home"
+      },
+      {
+        "label": "About Us",
+        "name": "About Us",
+        "href": "#about",
+        "url": "#about"
+      },
+      {
+        "label": "Services",
+        "name": "Services",
+        "href": "#services",
+        "url": "#services"
+      },
+      {
+        "label": "Why Choose Us",
+        "name": "Why Choose Us",
+        "href": "#why",
+        "url": "#why"
+      },
+      {
+        "label": "FAQs",
+        "name": "FAQs",
+        "href": "#faq",
+        "url": "#faq"
+      },
+      {
+        "label": "Contact Us",
+        "name": "Contact Us",
+        "href": "#contact",
+        "url": "#contact"
+      }
+    ],
+    "phone": "+100000000000",
+    "phoneHref": "tel:+100000000000",
+    "headerType": "sticky",
+    "contactStrip": {
+      "email": "info@xyz.com",
+      "phone": "+100000000000",
+      "address": "42 Clean Street, New York, NY 10001",
+      "mailHeading": "Send Us Email",
+      "visitHeading": "Our Location",
+      "pickupHeading": "Call For Pickup"
+    }
+  }
+}
