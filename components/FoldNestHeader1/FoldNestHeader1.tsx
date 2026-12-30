@@ -1,9 +1,9 @@
 "use client";
 
-import { mapThemeUploadAssetsInData, freshfoldAsset, getFreshfoldScrollContainer, scrollToFreshfoldSection } from "../../../lib/freshfoldAssets";
+import { mapThemeUploadAssetsInData, foldNestAsset, getFoldNestScrollContainer, scrollToFoldNestSection } from "../../../lib/foldNestAssets";
 import { handlePreviewMenuNavigate } from "../../../lib/sectionScroll";
 import { useOptionalPreview } from "../../context/PreviewContext";
-import { toLestowHref } from "../../../lib/lexoraPreview";
+import { toLestowHref } from "../../../lib/foldNestLinks";
 import { useEffect, useRef, useState } from "react";
 import { WebsiteIcon } from "../../../lib/websiteIcons";
 
@@ -51,11 +51,11 @@ function menuOf(data: Record<string, unknown>) {
   return items.length ? items : REPO_MENU;
 }
 
-export default function FreshfoldHeader1({ data = {} }: { data?: Record<string, unknown> }) {
+export default function FoldNestHeader1({ data = {} }: { data?: Record<string, unknown> }) {
   data = mapThemeUploadAssetsInData(data) as Record<string, unknown>;
   const preview = useOptionalPreview();
   const links = menuOf(data);
-  const logo = freshfoldAsset(String(data.logoImage || data.logo || ""));
+  const logo = foldNestAsset(String(data.logoImage || data.logo || ""));
   const headerRef = useRef<HTMLElement | null>(null);
   const [open, setOpen] = useState(false);
   const [active, setActive] = useState(links[0]?.href || "#home");
@@ -86,11 +86,11 @@ export default function FreshfoldHeader1({ data = {} }: { data?: Record<string, 
     setOpen(false);
     setActive(href);
     handlePreviewMenuNavigate(href, preview);
-    scrollToFreshfoldSection(href, 108);
+    scrollToFoldNestSection(href, 108);
   };
 
   useEffect(() => {
-    const linkId = "freshfold-fonts";
+    const linkId = "foldnest-fonts";
     if (!document.getElementById(linkId)) {
       const link = document.createElement("link");
       link.id = linkId;
@@ -118,7 +118,7 @@ export default function FreshfoldHeader1({ data = {} }: { data?: Record<string, 
   }, [open]);
 
   useEffect(() => {
-    const box = getFreshfoldScrollContainer();
+    const box = getFoldNestScrollContainer();
     const onScroll = () => {
       const scrollY = box ? box.scrollTop : window.scrollY;
       setScrolled(scrollY > 12);
@@ -162,7 +162,7 @@ export default function FreshfoldHeader1({ data = {} }: { data?: Record<string, 
         </div>
         <div className="mx-auto flex max-w-[1920px] items-center justify-between gap-4 px-4 py-2 sm:px-6 lg:gap-6 lg:px-[4.5%]">
           <button type="button" onClick={(event) => go("#home", event)} className="shrink-0">
-            <img src={logo} alt={String(data.logoAlt || data.logoText || "FreshFold")} className="h-10 w-auto object-contain sm:h-12 lg:h-14" data-editor-media data-editor-media-type="image" data-editor-media-role="logo" data-editor-media-overlay="show" data-editor-media-src={logo} />
+            <img src={logo} alt={String(data.logoAlt || data.logoText || "FoldNest")} className="h-10 w-auto object-contain sm:h-12 lg:h-14" data-editor-media data-editor-media-type="image" data-editor-media-role="logo" data-editor-media-overlay="show" data-editor-media-src={logo} />
           </button>
           <div className="hidden min-w-0 items-center lg:flex">
             {contacts.map((item, index) => (
@@ -232,12 +232,12 @@ export default function FreshfoldHeader1({ data = {} }: { data?: Record<string, 
     </>
   );
 }
-(FreshfoldHeader1 as typeof FreshfoldHeader1 & { editorFields: readonly string[]; defaultContent?: Record<string, unknown> }).editorFields = ["logoImage","logoAlt","logoText","contactStrip"];
-(FreshfoldHeader1 as typeof FreshfoldHeader1 & { editorFields: readonly string[]; defaultContent?: Record<string, unknown> }).defaultContent = {
+(FoldNestHeader1 as typeof FoldNestHeader1 & { editorFields: readonly string[]; defaultContent?: Record<string, unknown> }).editorFields = ["logoImage","logoAlt","logoText","contactStrip"];
+(FoldNestHeader1 as typeof FoldNestHeader1 & { editorFields: readonly string[]; defaultContent?: Record<string, unknown> }).defaultContent = {
   "logo": "assets/logo/logo.webp",
   "logoImage": "assets/logo/logo.webp",
-  "logoAlt": "FreshFold",
-  "logoText": "FreshFold",
+  "logoAlt": "FoldNest",
+  "logoText": "FoldNest",
   "logoTagline": "Laundry & Dry Cleaning",
   "menu": [
     {

@@ -1,14 +1,14 @@
 "use client";
 import { useState } from "react";
-import { mapThemeUploadAssetsInData , useFreshfoldReveal } from "../../../lib/freshfoldAssets";
+import { mapThemeUploadAssetsInData , useFoldNestReveal } from "../../../lib/foldNestAssets";
 
 const line = "w-full border-0 border-b border-slate-300 bg-transparent py-1.5 text-sm outline-none focus:border-[var(--secondary-text)]";
 
-export default function FreshfoldContact1({ data = {} }: { data?: Record<string, unknown> }) {
+export default function FoldNestContact1({ data = {} }: { data?: Record<string, unknown> }) {
   data = mapThemeUploadAssetsInData(data) as Record<string, unknown>;
   const [phone, setPhone] = useState("");
   const [sent, setSent] = useState(false);
-  const reveal = useFreshfoldReveal<HTMLDivElement>(0, 28);
+  const reveal = useFoldNestReveal<HTMLDivElement>(0, 28);
   return (
     <section id="contact" className="bg-white px-4 py-16 sm:px-6 sm:py-20" style={{ fontFamily: "var(--font-body)", color: "var(--secondary-text)" }}>
       <div ref={reveal.ref} style={reveal.style} className="mx-auto max-w-3xl">
@@ -37,8 +37,8 @@ export default function FreshfoldContact1({ data = {} }: { data?: Record<string,
     </section>
   );
 }
-(FreshfoldContact1 as typeof FreshfoldContact1 & { editorFields: readonly string[]; defaultContent?: Record<string, unknown> }).editorFields = ["tagline","heading","headingAccent","intro","firstNameText","lastNameText","emailText","phoneText","subjectText","messageText","submitText"];
-(FreshfoldContact1 as typeof FreshfoldContact1 & { editorFields: readonly string[]; defaultContent?: Record<string, unknown> }).defaultContent = {
+(FoldNestContact1 as typeof FoldNestContact1 & { editorFields: readonly string[]; defaultContent?: Record<string, unknown> }).editorFields = ["tagline","heading","headingAccent","intro","firstNameText","lastNameText","emailText","phoneText","subjectText","messageText","submitText"];
+(FoldNestContact1 as typeof FoldNestContact1 & { editorFields: readonly string[]; defaultContent?: Record<string, unknown> }).defaultContent = {
   "tagline": "CONTACT US",
   "heading": "Get in",
   "headingAccent": "Touch",

@@ -1,12 +1,12 @@
 "use client";
-import { mapThemeUploadAssetsInData, freshfoldAsset , useFreshfoldReveal } from "../../../lib/freshfoldAssets";
+import { mapThemeUploadAssetsInData, foldNestAsset , useFoldNestReveal } from "../../../lib/foldNestAssets";
 import { WebsiteIcon } from "../../../lib/websiteIcons";
 
-export default function FreshfoldWhyChooseUs1({ data = {} }: { data?: Record<string, unknown> }) {
+export default function FoldNestWhyChooseUs1({ data = {} }: { data?: Record<string, unknown> }) {
   data = mapThemeUploadAssetsInData(data) as Record<string, unknown>;
-  const image = freshfoldAsset(String(data.careImage || ""));
+  const image = foldNestAsset(String(data.careImage || ""));
   const points = Array.isArray(data.carePoints) ? (data.carePoints as Record<string, string>[]) : [];
-  const reveal = useFreshfoldReveal<HTMLDivElement>(40, 28);
+  const reveal = useFoldNestReveal<HTMLDivElement>(40, 28);
   return (
     <section id="why" className="relative overflow-hidden bg-white" style={{ fontFamily: "var(--font-body)" }}>
       <div className="relative w-full lg:min-h-[480px]">
@@ -47,8 +47,8 @@ export default function FreshfoldWhyChooseUs1({ data = {} }: { data?: Record<str
     </section>
   );
 }
-(FreshfoldWhyChooseUs1 as typeof FreshfoldWhyChooseUs1 & { editorFields: readonly string[]; defaultContent?: Record<string, unknown> }).editorFields = ["tagline","heading","headingAccent","intro","careImage","careImageAlt","carePoints"];
-(FreshfoldWhyChooseUs1 as typeof FreshfoldWhyChooseUs1 & { editorFields: readonly string[]; defaultContent?: Record<string, unknown> }).defaultContent = {
+(FoldNestWhyChooseUs1 as typeof FoldNestWhyChooseUs1 & { editorFields: readonly string[]; defaultContent?: Record<string, unknown> }).editorFields = ["tagline","heading","headingAccent","intro","careImage","careImageAlt","carePoints"];
+(FoldNestWhyChooseUs1 as typeof FoldNestWhyChooseUs1 & { editorFields: readonly string[]; defaultContent?: Record<string, unknown> }).defaultContent = {
   "tagline": "WHY CHOOSE US",
   "heading": "We Deliver Spotless",
   "headingAccent": "Laundry Results",

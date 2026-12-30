@@ -1,5 +1,5 @@
 "use client";
-import { mapThemeUploadAssetsInData, useFreshfoldReveal } from "../../../lib/freshfoldAssets";
+import { mapThemeUploadAssetsInData, useFoldNestReveal } from "../../../lib/foldNestAssets";
 import { WebsiteIcon } from "../../../lib/websiteIcons";
 
 function WashingMachineIcon() {
@@ -71,10 +71,10 @@ function InfinityLoopIcon() {
   );
 }
 
-export default function FreshfoldFeatures1({ data = {} }: { data?: Record<string, unknown> }) {
+export default function FoldNestFeatures1({ data = {} }: { data?: Record<string, unknown> }) {
   data = mapThemeUploadAssetsInData(data) as Record<string, unknown>;
   const items = Array.isArray(data.careHighlights) ? (data.careHighlights as Record<string, string>[]) : [];
-  const reveal = useFreshfoldReveal<HTMLDivElement>(100, 24);
+  const reveal = useFoldNestReveal<HTMLDivElement>(100, 24);
   return (
     <section className="relative z-20 -mt-12 w-full px-3 sm:-mt-16 sm:px-5 lg:-mt-20 lg:px-4" style={{ fontFamily: "var(--font-body)" }}>
       <div ref={reveal.ref} style={reveal.style} className="relative mx-auto w-full max-w-[1900px] drop-shadow-[0_10px_18px_rgba(5,20,40,0.18)]">
@@ -114,8 +114,8 @@ export default function FreshfoldFeatures1({ data = {} }: { data?: Record<string
     </section>
   );
 }
-(FreshfoldFeatures1 as typeof FreshfoldFeatures1 & { editorFields: readonly string[]; defaultContent?: Record<string, unknown> }).editorFields = ["icon","heading","careHighlights"];
-(FreshfoldFeatures1 as typeof FreshfoldFeatures1 & { editorFields: readonly string[]; defaultContent?: Record<string, unknown> }).defaultContent = {
+(FoldNestFeatures1 as typeof FoldNestFeatures1 & { editorFields: readonly string[]; defaultContent?: Record<string, unknown> }).editorFields = ["icon","heading","careHighlights"];
+(FoldNestFeatures1 as typeof FoldNestFeatures1 & { editorFields: readonly string[]; defaultContent?: Record<string, unknown> }).defaultContent = {
   "icon": "WashingMachine",
   "heading": "Trusted Fabric Care",
   "careHighlights": [

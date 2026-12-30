@@ -1,13 +1,13 @@
 "use client";
-import { mapThemeUploadAssetsInData, freshfoldAsset , useFreshfoldReveal } from "../../../lib/freshfoldAssets";
+import { mapThemeUploadAssetsInData, foldNestAsset , useFoldNestReveal } from "../../../lib/foldNestAssets";
 import { WebsiteIcon } from "../../../lib/websiteIcons";
 
-export default function FreshfoldAbout1({ data = {} }: { data?: Record<string, unknown> }) {
+export default function FoldNestAbout1({ data = {} }: { data?: Record<string, unknown> }) {
   data = mapThemeUploadAssetsInData(data) as Record<string, unknown>;
-  const image = freshfoldAsset(String(data.laundryImage || ""));
-  const imageSecondary = freshfoldAsset(String(data.foldedImage || ""));
+  const image = foldNestAsset(String(data.laundryImage || ""));
+  const imageSecondary = foldNestAsset(String(data.foldedImage || ""));
   const stats = Array.isArray(data.milestones) ? (data.milestones as Record<string, string>[]) : [];
-  const reveal = useFreshfoldReveal<HTMLDivElement>(0, 28);
+  const reveal = useFoldNestReveal<HTMLDivElement>(0, 28);
   return (
     <section id="about" className="relative overflow-hidden bg-white pt-10 pb-8 lg:pt-16" style={{ fontFamily: "var(--font-body)", color: "var(--secondary-text)" }}>
       <div ref={reveal.ref} style={reveal.style} className="mx-auto grid w-full max-w-[1800px] items-center gap-10 px-5 sm:px-8 lg:grid-cols-[44%_1fr] lg:px-[3.5%]">
@@ -53,12 +53,12 @@ export default function FreshfoldAbout1({ data = {} }: { data?: Record<string, u
     </section>
   );
 }
-(FreshfoldAbout1 as typeof FreshfoldAbout1 & { editorFields: readonly string[]; defaultContent?: Record<string, unknown> }).editorFields = ["tagline","heading","headingAccent","intro","laundryImage","laundryImageAlt","foldedImage","foldedImageAlt","milestones"];
-(FreshfoldAbout1 as typeof FreshfoldAbout1 & { editorFields: readonly string[]; defaultContent?: Record<string, unknown> }).defaultContent = {
+(FoldNestAbout1 as typeof FoldNestAbout1 & { editorFields: readonly string[]; defaultContent?: Record<string, unknown> }).editorFields = ["tagline","heading","headingAccent","intro","laundryImage","laundryImageAlt","foldedImage","foldedImageAlt","milestones"];
+(FoldNestAbout1 as typeof FoldNestAbout1 & { editorFields: readonly string[]; defaultContent?: Record<string, unknown> }).defaultContent = {
   "tagline": "ABOUT US",
   "heading": "Your Trusted Partner in",
   "headingAccent": "Laundry & Dry Cleaning",
-  "intro": "FreshFold provides careful washing, dry cleaning and steam ironing for homes, offices and hotels. Our trained team sorts, cleans and finishes every garment so it returns fresh, soft and ready to wear.",
+  "intro": "FoldNest provides careful washing, dry cleaning and steam ironing for homes, offices and hotels. Our trained team sorts, cleans and finishes every garment so it returns fresh, soft and ready to wear.",
   "laundryImage": "assets/img/about-main.webp",
   "laundryImageAlt": "Modern laundromat with front-load washing machines",
   "foldedImage": "assets/img/about-folded.webp",

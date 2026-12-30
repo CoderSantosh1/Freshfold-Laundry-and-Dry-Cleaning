@@ -1,8 +1,8 @@
 {
-  "key": "FreshfoldContact1",
+  "key": "FoldNestContact1",
   "sectionType": "Contact",
   "folder": "contact",
-  "name": "FreshfoldContact1",
+  "name": "FoldNestContact1",
   "editorFields": [
     "tagline",
     "heading",

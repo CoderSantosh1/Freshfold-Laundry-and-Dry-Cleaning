@@ -1,6 +1,6 @@
 Lestow Theme Upload package
 Theme key: freshfold-laundry-20261230
-Title: FreshFold Laundry
+Title: FoldNest Laundry
 Category: laundry
 
 Next steps:

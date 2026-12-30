@@ -1,8 +1,8 @@
 {
-  "key": "FreshfoldHeader1",
+  "key": "FoldNestHeader1",
   "sectionType": "Header",
   "folder": "header",
-  "name": "FreshfoldHeader1",
+  "name": "FoldNestHeader1",
   "editorFields": [
     "logoImage",
     "logoAlt",
@@ -12,8 +12,8 @@
   "defaultContent": {
     "logo": "assets/logo/logo.webp",
     "logoImage": "assets/logo/logo.webp",
-    "logoAlt": "FreshFold",
-    "logoText": "FreshFold",
+    "logoAlt": "FoldNest",
+    "logoText": "FoldNest",
     "logoTagline": "Laundry & Dry Cleaning",
     "menu": [
       {

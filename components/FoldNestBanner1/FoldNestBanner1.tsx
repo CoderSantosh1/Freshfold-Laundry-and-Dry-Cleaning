@@ -1,17 +1,17 @@
 "use client";
-import { mapThemeUploadAssetsInData, freshfoldAsset, scrollToFreshfoldSection, useFreshfoldReveal } from "../../../lib/freshfoldAssets";
+import { mapThemeUploadAssetsInData, foldNestAsset, scrollToFoldNestSection, useFoldNestReveal } from "../../../lib/foldNestAssets";
 
 function go(event: React.MouseEvent<HTMLAnchorElement>) {
   const href = event.currentTarget.getAttribute("href") || "";
   if (/^(https?:|mailto:|tel:)/i.test(href)) return;
   event.preventDefault();
-  scrollToFreshfoldSection(href, 108);
+  scrollToFoldNestSection(href, 108);
 }
 
-export default function FreshfoldBanner1({ data = {} }: { data?: Record<string, unknown> }) {
+export default function FoldNestBanner1({ data = {} }: { data?: Record<string, unknown> }) {
   data = mapThemeUploadAssetsInData(data) as Record<string, unknown>;
-  const image = freshfoldAsset(String(data.washImage || ""));
-  const reveal = useFreshfoldReveal<HTMLDivElement>(40, 24);
+  const image = foldNestAsset(String(data.washImage || ""));
+  const reveal = useFoldNestReveal<HTMLDivElement>(40, 24);
   return (
     <section
       id="home"
@@ -68,8 +68,8 @@ export default function FreshfoldBanner1({ data = {} }: { data?: Record<string, 
     </section>
   );
 }
-(FreshfoldBanner1 as typeof FreshfoldBanner1 & { editorFields: readonly string[]; defaultContent?: Record<string, unknown> }).editorFields = ["tagline","heading","headingAccent","intro","pickupButton","pickupHref","servicesButton","servicesHref","washImage","washImageAlt"];
-(FreshfoldBanner1 as typeof FreshfoldBanner1 & { editorFields: readonly string[]; defaultContent?: Record<string, unknown> }).defaultContent = {
+(FoldNestBanner1 as typeof FoldNestBanner1 & { editorFields: readonly string[]; defaultContent?: Record<string, unknown> }).editorFields = ["tagline","heading","headingAccent","intro","pickupButton","pickupHref","servicesButton","servicesHref","washImage","washImageAlt"];
+(FoldNestBanner1 as typeof FoldNestBanner1 & { editorFields: readonly string[]; defaultContent?: Record<string, unknown> }).defaultContent = {
   "id": "home",
   "tagline": "LAUNDRY & DRY CLEANING",
   "heading": "Fresh, Clean",

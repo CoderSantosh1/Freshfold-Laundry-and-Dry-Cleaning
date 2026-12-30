@@ -1,8 +1,8 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
-import { mapThemeUploadAssetsInData, freshfoldAsset, scrollToFreshfoldSection, useFreshfoldReveal } from "../../../lib/freshfoldAssets";
+import { mapThemeUploadAssetsInData, foldNestAsset, scrollToFoldNestSection, useFoldNestReveal } from "../../../lib/foldNestAssets";
 
-export default function FreshfoldServices1({ data = {} }: { data?: Record<string, unknown> }) {
+export default function FoldNestServices1({ data = {} }: { data?: Record<string, unknown> }) {
   data = mapThemeUploadAssetsInData(data) as Record<string, unknown>;
   const items = Array.isArray(data.laundryServices) ? (data.laundryServices as Record<string, string>[]) : [];
   const count = items.length || 1;
@@ -14,8 +14,8 @@ export default function FreshfoldServices1({ data = {} }: { data?: Record<string
   const perView = width < 640 ? 1 : width < 1024 ? 2 : 4;
   const card = width / perView;
   const cardHref = String(data.serviceHref || "#contact").trim() || "#contact";
-  const headReveal = useFreshfoldReveal<HTMLDivElement>(0, 24);
-  const gridReveal = useFreshfoldReveal<HTMLDivElement>(120, 28);
+  const headReveal = useFoldNestReveal<HTMLDivElement>(0, 24);
+  const gridReveal = useFoldNestReveal<HTMLDivElement>(120, 28);
 
   useEffect(() => {
     const measure = () => setWidth(viewRef.current?.clientWidth ?? 0);
@@ -34,7 +34,7 @@ export default function FreshfoldServices1({ data = {} }: { data?: Record<string
   const handleCardClick = (event: React.MouseEvent<HTMLAnchorElement>) => {
     if (/^(https?:|mailto:|tel:)/i.test(cardHref)) return;
     event.preventDefault();
-    scrollToFreshfoldSection(cardHref, 108);
+    scrollToFoldNestSection(cardHref, 108);
   };
 
   return (
@@ -62,7 +62,7 @@ export default function FreshfoldServices1({ data = {} }: { data?: Record<string
             }}
           >
             {loop.map((item, i) => {
-              const src = freshfoldAsset(item.serviceImage);
+              const src = foldNestAsset(item.serviceImage);
               return (
                 <article key={i} className="shrink-0 px-1.5" style={{ width: card || "100%" }}>
                   <a
@@ -85,8 +85,8 @@ export default function FreshfoldServices1({ data = {} }: { data?: Record<string
     </section>
   );
 }
-(FreshfoldServices1 as typeof FreshfoldServices1 & { editorFields: readonly string[]; defaultContent?: Record<string, unknown> }).editorFields = ["tagline","heading","headingAccent","subheading","serviceHref","laundryServices"];
-(FreshfoldServices1 as typeof FreshfoldServices1 & { editorFields: readonly string[]; defaultContent?: Record<string, unknown> }).defaultContent = {
+(FoldNestServices1 as typeof FoldNestServices1 & { editorFields: readonly string[]; defaultContent?: Record<string, unknown> }).editorFields = ["tagline","heading","headingAccent","subheading","serviceHref","laundryServices"];
+(FoldNestServices1 as typeof FoldNestServices1 & { editorFields: readonly string[]; defaultContent?: Record<string, unknown> }).defaultContent = {
   "tagline": "OUR SERVICES",
   "heading": "Complete",
   "headingAccent": "Laundry Care",

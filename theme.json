@@ -1,11 +1,11 @@
 {
   "key": "freshfold-laundry-20261230",
-  "title": "FreshFold Laundry",
+  "title": "FoldNest Laundry",
   "type": "Single Page Website",
   "categorySlug": "laundry",
   "previewImage": "assets/preview.webp",
   "image": "assets/preview.webp",
-  "previewDescription": "FreshFold laundry and dry cleaning",
+  "previewDescription": "FoldNest laundry and dry cleaning",
   "pages": [
     {
       "id": "home",
@@ -36,15 +36,15 @@
     "Footer"
   ],
   "sectionVariants": {
-    "FAQ": "FreshfoldFAQ1",
-    "About": "FreshfoldAbout1",
-    "Banner": "FreshfoldBanner1",
-    "Footer": "FreshfoldFooter1",
-    "Header": "FreshfoldHeader1",
-    "Contact": "FreshfoldContact1",
-    "Features": "FreshfoldFeatures1",
-    "Services": "FreshfoldServices1",
-    "WhyChooseUs": "FreshfoldWhyChooseUs1"
+    "FAQ": "FoldNestFAQ1",
+    "About": "FoldNestAbout1",
+    "Banner": "FoldNestBanner1",
+    "Footer": "FoldNestFooter1",
+    "Header": "FoldNestHeader1",
+    "Contact": "FoldNestContact1",
+    "Features": "FoldNestFeatures1",
+    "Services": "FoldNestServices1",
+    "WhyChooseUs": "FoldNestWhyChooseUs1"
   },
   "variables": {
     "--blue-bg": "#0a4754",

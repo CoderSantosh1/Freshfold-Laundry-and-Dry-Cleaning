@@ -1,7 +1,7 @@
 import {
   rewriteLocalThemeUploadUrl,
   themeUploadAsset,
-} from "./restaurantFoodAssets";
+} from "./foldNestMedia";
 
 /** Encode path segments (spaces in `main logo/…`) without double-encoding. */
 function encodeMediaUrl(url: string) {
@@ -67,10 +67,10 @@ export function mediaSrc(src?: string | null) {
   return themeUploadAsset(t);
 }
 
-const LEXORA_PRACTICE_KEY = "lestow-lexora-practice";
+const FOLDNEST_SERVICE_KEY = "lestow-foldnest-service";
 
-/** Persist selected practice-area slug for Lex Firm detail page. */
-export function rememberLexoraPractice(url?: string | null) {
+/** Persist selected service slug for service detail page. */
+export function rememberFoldNestService(url?: string | null) {
   if (typeof window === "undefined") return;
   const raw = String(url || "").trim();
   if (!raw) return;
@@ -95,17 +95,17 @@ export function rememberLexoraPractice(url?: string | null) {
   }
   if (!slug) return;
   try {
-    sessionStorage.setItem(LEXORA_PRACTICE_KEY, slug);
+    sessionStorage.setItem(FOLDNEST_SERVICE_KEY, slug);
   } catch {
     /* ignore quota / private mode */
   }
 }
 
-/** Read practice-area slug stored by rememberLexoraPractice. */
-export function readLexoraPractice() {
+/** Read service slug stored by rememberFoldNestService. */
+export function readFoldNestService() {
   if (typeof window === "undefined") return "";
   try {
-    return String(sessionStorage.getItem(LEXORA_PRACTICE_KEY) || "").trim();
+    return String(sessionStorage.getItem(FOLDNEST_SERVICE_KEY) || "").trim();
   } catch {
     return "";
   }
@@ -137,7 +137,7 @@ function isExternalHttpHref(raw: string) {
 }
 
 /**
- * Lexora Next.js routes → Lestow preview page hashes / team detail paths.
+ * Next.js routes → Lestow preview page hashes / team detail paths.
  * Nested detail URLs collapse to the list page (no alien BlogDetail skin).
  */
 export function toLestowHref(url?: string | null) {
@@ -295,7 +295,7 @@ export function toLestowHref(url?: string | null) {
   if (insightDetail) return "#page-insight-detail";
 
   // Detail routes — compose opens the detail page when it exists, else falls
-  // back to the list page (Lexora / packs without *-id-detail).
+  // back to the list page (packs without *-id-detail).
   const destinationDetail = path.match(/^\/destinations?\/([^/]+)$/i);
   if (destinationDetail) {
     return `#page-destination-id-detail/${destinationDetail[1].toLowerCase()}`;

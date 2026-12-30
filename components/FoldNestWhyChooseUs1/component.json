@@ -1,8 +1,8 @@
 {
-  "key": "FreshfoldWhyChooseUs1",
+  "key": "FoldNestWhyChooseUs1",
   "sectionType": "WhyChooseUs",
   "folder": "whychooseus",
-  "name": "FreshfoldWhyChooseUs1",
+  "name": "FoldNestWhyChooseUs1",
   "editorFields": [
     "tagline",
     "heading",

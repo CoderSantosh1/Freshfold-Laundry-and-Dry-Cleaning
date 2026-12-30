@@ -1,8 +1,8 @@
 {
-  "key": "FreshfoldServices1",
+  "key": "FoldNestServices1",
   "sectionType": "Services",
   "folder": "services",
-  "name": "FreshfoldServices1",
+  "name": "FoldNestServices1",
   "editorFields": [
     "tagline",
     "heading",

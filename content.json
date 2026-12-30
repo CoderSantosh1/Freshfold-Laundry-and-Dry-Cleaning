@@ -407,7 +407,7 @@
         "supportButtonHref": "/#contact",
         "supportDescription": "Tell us what needs fixing and a FixCraft coordinator will reply promptly with clear answers."
       },
-      "FreshfoldFAQ1": {
+      "FoldNestFAQ1": {
         "tagline": "FAQS",
         "heading": "Frequently Asked",
         "headingAccent": "Questions",
@@ -2216,11 +2216,11 @@
         "secondaryButtonHref": "/#services",
         "secondaryDescription": "From kitchen appliances and HVAC systems to electrical panels and smart locks, we explain the issue clearly before turning a single wrench."
       },
-      "FreshfoldAbout1": {
+      "FoldNestAbout1": {
         "tagline": "ABOUT US",
         "heading": "Your Trusted Partner in",
         "headingAccent": "Laundry & Dry Cleaning",
-        "intro": "FreshFold provides careful washing, dry cleaning and steam ironing for homes, offices and hotels. Our trained team sorts, cleans and finishes every garment so it returns fresh, soft and ready to wear.",
+        "intro": "FoldNest provides careful washing, dry cleaning and steam ironing for homes, offices and hotels. Our trained team sorts, cleans and finishes every garment so it returns fresh, soft and ready to wear.",
         "laundryImage": "assets/img/about-main.webp",
         "laundryImageAlt": "Modern laundromat with front-load washing machines",
         "foldedImage": "assets/img/about-folded.webp",
@@ -3835,7 +3835,7 @@
         ],
         "subtitle": "PROFESSIONAL MOBILE REPAIR"
       },
-      "FreshfoldBanner1": {
+      "FoldNestBanner1": {
         "id": "home",
         "tagline": "LAUNDRY & DRY CLEANING",
         "heading": "Fresh, Clean",
@@ -5151,10 +5151,10 @@
         "socialTitle": "Follow us",
         "contactTitle": "Get in Touch"
       },
-      "FreshfoldFooter1": {
+      "FoldNestFooter1": {
         "logo": "assets/logo/white-logo.webp",
         "logoImage": "assets/logo/white-logo.webp",
-        "logoAlt": "FreshFold",
+        "logoAlt": "FoldNest",
         "email": "info@xyz.com",
         "emailHref": "mailto:info@xyz.com",
         "phone": "+100000000000",
@@ -6498,11 +6498,11 @@
         "logoImage": "https://lestow-uploads.s3.ap-south-1.amazonaws.com/themes/fixcraft-repair-20261229000000/assets/logo.svg",
         "buttonHref": "/#contact"
       },
-      "FreshfoldHeader1": {
+      "FoldNestHeader1": {
         "logo": "assets/logo/logo.webp",
         "logoImage": "assets/logo/logo.webp",
-        "logoAlt": "FreshFold",
-        "logoText": "FreshFold",
+        "logoAlt": "FoldNest",
+        "logoText": "FoldNest",
         "logoTagline": "Laundry & Dry Cleaning",
         "menu": [
           {
@@ -8103,7 +8103,7 @@
         "headingSuffix": "Today",
         "headingHighlight": "Fixed"
       },
-      "FreshfoldContact1": {
+      "FoldNestContact1": {
         "tagline": "CONTACT US",
         "heading": "Get in",
         "headingAccent": "Touch",
@@ -10430,7 +10430,7 @@
       }
     },
     "Features": {
-      "FreshfoldFeatures1": {
+      "FoldNestFeatures1": {
         "icon": "WashingMachine",
         "heading": "Trusted Fabric Care",
         "careHighlights": [
@@ -12771,7 +12771,7 @@
         "ctaSecondaryButton": "Book a Repair",
         "ctaSecondaryButtonHref": "/#contact"
       },
-      "FreshfoldServices1": {
+      "FoldNestServices1": {
         "tagline": "OUR SERVICES",
         "heading": "Complete",
         "headingAccent": "Laundry Care",
@@ -14754,7 +14754,7 @@
         "description": "From cracked screens to unexpected faults, we explain what your phone needs, what it will cost, and what can wait.",
         "backgroundImage": "https://lestow-uploads.s3.ap-south-1.amazonaws.com/themes/mobifix-home-20261228120000-export/assets/other/why-choose-us-background.webp"
       },
-      "FreshfoldWhyChooseUs1": {
+      "FoldNestWhyChooseUs1": {
         "tagline": "WHY CHOOSE US",
         "heading": "We Deliver Spotless",
         "headingAccent": "Laundry Results",

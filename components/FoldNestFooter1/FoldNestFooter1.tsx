@@ -1,11 +1,11 @@
 "use client";
-import { mapThemeUploadAssetsInData, freshfoldAsset, useFreshfoldReveal } from "../../../lib/freshfoldAssets";
+import { mapThemeUploadAssetsInData, foldNestAsset, useFoldNestReveal } from "../../../lib/foldNestAssets";
 import { WebsiteIcon } from "../../../lib/websiteIcons";
 import { getSocialPlatformIcon } from "../../../lib/socialPlatforms";
 
-export default function FreshfoldFooter1({ data = {} }: { data?: Record<string, unknown> }) {
+export default function FoldNestFooter1({ data = {} }: { data?: Record<string, unknown> }) {
   data = mapThemeUploadAssetsInData(data) as Record<string, unknown>;
-  const logo = freshfoldAsset(String(data.logoImage || data.logo || ""));
+  const logo = foldNestAsset(String(data.logoImage || data.logo || ""));
   const style: Record<string, string> = { background: "var(--blue-bg)", color: "#ffffff", fontFamily: "var(--font-body)" };
   if (data.footerBackgroundType === "gradient" && data.footerBackgroundColor && data.footerGradientColor) style.background = `linear-gradient(135deg, ${data.footerBackgroundColor}, ${data.footerGradientColor})`;
   else if (typeof data.footerBackgroundColor === "string" && data.footerBackgroundColor) style.background = String(data.footerBackgroundColor);
@@ -16,11 +16,11 @@ export default function FreshfoldFooter1({ data = {} }: { data?: Record<string, 
     { icon: "MapPin", label: String(data.address ?? ""), href: "" },
   ].filter((row) => row.label.trim().length > 0);
   const social = Array.isArray(data.socialLinks) ? (data.socialLinks as Record<string, string>[]) : [];
-  const reveal = useFreshfoldReveal<HTMLDivElement>(0, 28);
+  const reveal = useFoldNestReveal<HTMLDivElement>(0, 28);
   return (
     <footer style={style}>
       <div ref={reveal.ref} style={reveal.style} className="mx-auto flex max-w-6xl flex-col gap-8 px-5 py-8 sm:px-8 sm:py-10 lg:flex-row lg:items-center lg:justify-between lg:gap-12">
-        <img src={logo} alt={String(data.logoAlt || "FreshFold")} className="h-24 w-auto object-contain sm:h-28 lg:h-32" data-editor-media data-editor-media-type="image" data-editor-media-role="logo" data-editor-media-overlay="show" data-editor-media-src={logo} />
+        <img src={logo} alt={String(data.logoAlt || "FoldNest")} className="h-24 w-auto object-contain sm:h-28 lg:h-32" data-editor-media data-editor-media-type="image" data-editor-media-role="logo" data-editor-media-overlay="show" data-editor-media-src={logo} />
         <span className="hidden h-16 w-px bg-white/35 lg:block" />
         <div className="lg:min-w-[420px]">
           <ul className="space-y-3 text-sm sm:text-[15px]">
@@ -57,11 +57,11 @@ export default function FreshfoldFooter1({ data = {} }: { data?: Record<string, 
     </footer>
   );
 }
-(FreshfoldFooter1 as typeof FreshfoldFooter1 & { editorFields: readonly string[]; defaultContent?: Record<string, unknown> }).editorFields = ["logoImage","logoAlt","phone","email","address","socialLinks"];
-(FreshfoldFooter1 as typeof FreshfoldFooter1 & { editorFields: readonly string[]; defaultContent?: Record<string, unknown> }).defaultContent = {
+(FoldNestFooter1 as typeof FoldNestFooter1 & { editorFields: readonly string[]; defaultContent?: Record<string, unknown> }).editorFields = ["logoImage","logoAlt","phone","email","address","socialLinks"];
+(FoldNestFooter1 as typeof FoldNestFooter1 & { editorFields: readonly string[]; defaultContent?: Record<string, unknown> }).defaultContent = {
   "logo": "assets/logo/white-logo.webp",
   "logoImage": "assets/logo/white-logo.webp",
-  "logoAlt": "FreshFold",
+  "logoAlt": "FoldNest",
   "email": "info@xyz.com",
   "emailHref": "mailto:info@xyz.com",
   "phone": "+100000000000",

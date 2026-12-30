@@ -234,26 +234,26 @@ export function resolveThemeUploadAssetKey(): string {
     }
   }
   return (
-    process.env.NEXT_PUBLIC_RESTAURANT_THEME_KEY?.trim() || "restaurant-food-1"
+    process.env.NEXT_PUBLIC_RESTAURANT_THEME_KEY?.trim() || "freshfold-laundry-20261230"
   );
 }
 
 /** @deprecated use resolveThemeUploadAssetKey */
-export function resolveRestaurantFoodThemeKey(): string {
+export function resolveFoldNestMediaThemeKey(): string {
   return resolveThemeUploadAssetKey();
 }
 
-export function restaurantFoodAssetBase(themeKey?: string) {
+export function foldNestMediaAssetBase(themeKey?: string) {
   const key = (themeKey || resolveThemeUploadAssetKey()).trim();
   return `${S3_THEMES}/${key}/assets`;
 }
 
 /** Alias — Theme Upload (any category) asset base */
-export const themeUploadAssetBase = restaurantFoodAssetBase;
+export const themeUploadAssetBase = foldNestMediaAssetBase;
 
-/** @deprecated use restaurantFoodAssetBase() — kept for older imports */
-export const RESTAURANT_FOOD_ASSET_BASE = restaurantFoodAssetBase(
-  "restaurant-food-1",
+/** @deprecated use foldNestMediaAssetBase() — kept for older imports */
+export const FOLDNEST_ASSET_BASE = foldNestMediaAssetBase(
+  "freshfold-laundry-20261230",
 );
 
 /** Pack URLs sometimes keep `http://localhost:4000/uploads/themes/...` — map to S3. */
@@ -276,18 +276,18 @@ export function rewriteLocalThemeUploadUrl(url: string): string {
 }
 
 /** Map package paths like `/banner/hero.webp` → public S3 URL for active theme key. */
-export function restaurantFoodAsset(path: string | undefined | null) {
+export function foldNestMediaAsset(path: string | undefined | null) {
   const raw = String(path || "").trim();
   if (!raw) return "";
   if (/^(data:|blob:)/i.test(raw)) return raw;
   if (/^https?:/i.test(raw)) return rewriteLocalThemeUploadUrl(raw);
   const cleaned = raw.replace(/^\.\//, "").replace(/^\/+/, "");
   const segments = cleaned.split("/").map((part) => encodeURIComponent(part));
-  return `${restaurantFoodAssetBase()}/${segments.join("/")}`;
+  return `${foldNestMediaAssetBase()}/${segments.join("/")}`;
 }
 
 /** Alias for Theme Upload (wedding / restaurant / …) */
-export const themeUploadAsset = restaurantFoodAsset;
+export const themeUploadAsset = foldNestMediaAsset;
 
 /** True when preview/editor URL has a Theme Upload template key. */
 export function isThemeUploadAssetContext(): boolean {
@@ -308,7 +308,7 @@ export function isThemeUploadAssetContext(): boolean {
 }
 
 /** @deprecated use isThemeUploadAssetContext */
-export function isRestaurantFoodThemeContext(): boolean {
+export function isFoldNestMediaThemeContext(): boolean {
   return isThemeUploadAssetContext();
 }
 

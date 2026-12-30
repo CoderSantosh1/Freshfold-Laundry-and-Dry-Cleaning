@@ -1,8 +1,8 @@
 {
-  "key": "FreshfoldFeatures1",
+  "key": "FoldNestFeatures1",
   "sectionType": "Features",
   "folder": "features",
-  "name": "FreshfoldFeatures1",
+  "name": "FoldNestFeatures1",
   "editorFields": [
     "icon",
     "heading",

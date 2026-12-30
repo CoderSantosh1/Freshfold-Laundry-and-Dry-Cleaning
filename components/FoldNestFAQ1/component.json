@@ -1,8 +1,8 @@
 {
-  "key": "FreshfoldFAQ1",
+  "key": "FoldNestFAQ1",
   "sectionType": "FAQ",
   "folder": "faq",
-  "name": "FreshfoldFAQ1",
+  "name": "FoldNestFAQ1",
   "editorFields": [
     "tagline",
     "heading",

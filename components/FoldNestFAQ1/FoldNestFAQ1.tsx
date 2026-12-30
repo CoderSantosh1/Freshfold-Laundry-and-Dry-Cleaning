@@ -1,10 +1,10 @@
 "use client";
-import { mapThemeUploadAssetsInData , useFreshfoldReveal } from "../../../lib/freshfoldAssets";
+import { mapThemeUploadAssetsInData , useFoldNestReveal } from "../../../lib/foldNestAssets";
 
-export default function FreshfoldFAQ1({ data = {} }: { data?: Record<string, unknown> }) {
+export default function FoldNestFAQ1({ data = {} }: { data?: Record<string, unknown> }) {
   data = mapThemeUploadAssetsInData(data) as Record<string, unknown>;
   const items = Array.isArray(data.laundryFaqs) ? (data.laundryFaqs as Record<string, string>[]) : [];
-  const reveal = useFreshfoldReveal<HTMLDivElement>(0, 28);
+  const reveal = useFoldNestReveal<HTMLDivElement>(0, 28);
   return (
     <section id="faq" className="bg-[#f7f8fa] px-4 py-16 sm:px-6 sm:py-20" style={{ fontFamily: "var(--font-body)" }}>
       <div ref={reveal.ref} style={reveal.style} className="mx-auto max-w-6xl">
@@ -30,8 +30,8 @@ export default function FreshfoldFAQ1({ data = {} }: { data?: Record<string, unk
     </section>
   );
 }
-(FreshfoldFAQ1 as typeof FreshfoldFAQ1 & { editorFields: readonly string[]; defaultContent?: Record<string, unknown> }).editorFields = ["tagline","heading","headingAccent","laundryFaqs"];
-(FreshfoldFAQ1 as typeof FreshfoldFAQ1 & { editorFields: readonly string[]; defaultContent?: Record<string, unknown> }).defaultContent = {
+(FoldNestFAQ1 as typeof FoldNestFAQ1 & { editorFields: readonly string[]; defaultContent?: Record<string, unknown> }).editorFields = ["tagline","heading","headingAccent","laundryFaqs"];
+(FoldNestFAQ1 as typeof FoldNestFAQ1 & { editorFields: readonly string[]; defaultContent?: Record<string, unknown> }).defaultContent = {
   "tagline": "FAQS",
   "heading": "Frequently Asked",
   "headingAccent": "Questions",

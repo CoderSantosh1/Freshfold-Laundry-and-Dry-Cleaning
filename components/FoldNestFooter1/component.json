@@ -1,8 +1,8 @@
 {
-  "key": "FreshfoldFooter1",
+  "key": "FoldNestFooter1",
   "sectionType": "Footer",
   "folder": "footer",
-  "name": "FreshfoldFooter1",
+  "name": "FoldNestFooter1",
   "editorFields": [
     "logoImage",
     "logoAlt",
@@ -14,7 +14,7 @@
   "defaultContent": {
     "logo": "assets/logo/white-logo.webp",
     "logoImage": "assets/logo/white-logo.webp",
-    "logoAlt": "FreshFold",
+    "logoAlt": "FoldNest",
     "email": "info@xyz.com",
     "emailHref": "mailto:info@xyz.com",
     "phone": "+100000000000",

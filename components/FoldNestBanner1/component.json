@@ -1,8 +1,8 @@
 {
-  "key": "FreshfoldBanner1",
+  "key": "FoldNestBanner1",
   "sectionType": "Banner",
   "folder": "banner",
-  "name": "FreshfoldBanner1",
+  "name": "FoldNestBanner1",
   "editorFields": [
     "tagline",
     "heading",

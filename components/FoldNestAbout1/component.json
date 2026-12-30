@@ -1,8 +1,8 @@
 {
-  "key": "FreshfoldAbout1",
+  "key": "FoldNestAbout1",
   "sectionType": "About",
   "folder": "about",
-  "name": "FreshfoldAbout1",
+  "name": "FoldNestAbout1",
   "editorFields": [
     "tagline",
     "heading",
@@ -18,7 +18,7 @@
     "tagline": "ABOUT US",
     "heading": "Your Trusted Partner in",
     "headingAccent": "Laundry & Dry Cleaning",
-    "intro": "FreshFold provides careful washing, dry cleaning and steam ironing for homes, offices and hotels. Our trained team sorts, cleans and finishes every garment so it returns fresh, soft and ready to wear.",
+    "intro": "FoldNest provides careful washing, dry cleaning and steam ironing for homes, offices and hotels. Our trained team sorts, cleans and finishes every garment so it returns fresh, soft and ready to wear.",
     "laundryImage": "assets/img/about-main.webp",
     "laundryImageAlt": "Modern laundromat with front-load washing machines",
     "foldedImage": "assets/img/about-folded.webp",

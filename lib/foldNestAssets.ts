@@ -27,7 +27,7 @@ function resolveThemeAssetKey() {
   return THEME_KEY;
 }
 
-export function freshfoldAsset(path: string | undefined | null) {
+export function foldNestAsset(path: string | undefined | null) {
   const raw = String(path || "").trim();
   if (!raw) return "";
   if (/^(https?:|data:|blob:)/i.test(raw)) return raw;
@@ -36,14 +36,14 @@ export function freshfoldAsset(path: string | undefined | null) {
   return LOCAL_THEMES + "/" + resolveThemeAssetKey() + "/assets/" + segments.join("/");
 }
 
-export const themeUploadAsset = freshfoldAsset;
+export const themeUploadAsset = foldNestAsset;
 
 export function mapThemeUploadAssetsInData<T>(data: T): T {
   const walk = (value: unknown): unknown => {
     if (typeof value === "string") {
       if (/^(data:|blob:|#|mailto:|tel:)/i.test(value)) return value;
       if (/^https?:/i.test(value)) return /\s|\/themes\//i.test(value) ? encodeURI(value) : value;
-      if (/\.(png|jpe?g|webp|gif|svg|avif)(\?|$)/i.test(value)) return freshfoldAsset(value);
+      if (/\.(png|jpe?g|webp|gif|svg|avif)(\?|$)/i.test(value)) return foldNestAsset(value);
       return value;
     }
     if (Array.isArray(value)) return value.map(walk);
@@ -57,7 +57,7 @@ export function mapThemeUploadAssetsInData<T>(data: T): T {
   return walk(data) as T;
 }
 
-export function getFreshfoldScrollContainer(): HTMLElement | null {
+export function getFoldNestScrollContainer(): HTMLElement | null {
   if (typeof document === "undefined") return null;
   const box = document.querySelector("[data-template-scroll]") as HTMLElement | null;
   if (!box) return null;
@@ -66,12 +66,12 @@ export function getFreshfoldScrollContainer(): HTMLElement | null {
   return canScroll ? box : null;
 }
 
-export function scrollToFreshfoldSection(href: string, offset = 96): boolean {
+export function scrollToFoldNestSection(href: string, offset = 96): boolean {
   if (typeof document === "undefined") return false;
   const hashIdx = href.indexOf("#");
   const rawId = (hashIdx >= 0 ? href.slice(hashIdx + 1) : href).trim();
   if (!rawId) {
-    const box = getFreshfoldScrollContainer();
+    const box = getFoldNestScrollContainer();
     if (box) box.scrollTo({ top: 0, behavior: "smooth" });
     else window.scrollTo({ top: 0, behavior: "smooth" });
     return true;
@@ -81,7 +81,7 @@ export function scrollToFreshfoldSection(href: string, offset = 96): boolean {
     (document.querySelector(`[data-section-id="${rawId}"]`) as HTMLElement | null) ||
     (document.querySelector(`[id$="-${rawId}"]`) as HTMLElement | null);
   if (!el) return false;
-  const box = getFreshfoldScrollContainer();
+  const box = getFoldNestScrollContainer();
   if (box) {
     const top = el.getBoundingClientRect().top - box.getBoundingClientRect().top + box.scrollTop - offset;
     box.scrollTo({ top: Math.max(0, top), behavior: "smooth" });
@@ -92,7 +92,7 @@ export function scrollToFreshfoldSection(href: string, offset = 96): boolean {
   return true;
 }
 
-export function useFreshfoldReveal<T extends HTMLElement = HTMLDivElement>(delayMs = 0, distancePx = 28) {
+export function useFoldNestReveal<T extends HTMLElement = HTMLDivElement>(delayMs = 0, distancePx = 28) {
   const ref = useRef<T | null>(null);
   const [shown, setShown] = useState(false);
 
